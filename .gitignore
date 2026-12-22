@@ -20,6 +20,7 @@
 # Certificates and security
 **/certificates/
 **/keystore/
+**/secrets
 
 # Runtime configuration (environment-specific)
 **/config/local
@@ -29,6 +30,7 @@
 **/.container-init.conf
 
 # Backup and converted files
+**/backups
 **/conversion-report.txt
 **.digest.json
 
