@@ -41,3 +41,6 @@
 
 # Alarm history files
 **/.alarms_*
+
+#Docker config
+**/.env

@@ -1,0 +1,36 @@
+name: ignition-core-lab
+
+services:
+  gateway:
+    image: inductiveautomation/ignition:8.3.10
+    restart: unless-stopped
+    ports:
+      - 9088:8088
+      - 9043:8043
+    volumes:
+    - gateway-data:/usr/local/bin/ignition/data                          # runtime, not in Git
+    - ./services/ignition/projects:/usr/local/bin/ignition/data/projects # in Git
+    - ./services/ignition/config:/usr/local/bin/ignition/data/config     # in Git
+    environment:
+      ACCEPT_IGNITION_EULA: "Y"   # you accept Inductive Automation's EULA
+      IGNITION_EDITION: standard
+      GATEWAY_ADMIN_USERNAME: admin
+      GATEWAY_ADMIN_PASSWORD_FILE: /run/secrets/gateway_admin_password
+      DISABLE_QUICKSTART: "true"
+      IGNITION_UID: ${IGNITION_UID}
+      IGNITION_GID: ${IGNITION_GID}
+      TZ: ${TZ}
+    secrets:
+      - gateway_admin_password
+    command: >
+      -n ignition-core-lab
+      -m 1024
+      --
+      wrapper.java.initmemory=512
+      -Dignition.allowunsignedmodules=true
+
+secrets:
+  gateway_admin_password:
+    file: secrets/GATEWAY_ADMIN_PASSWORD
+volumes:
+  gateway-data:
