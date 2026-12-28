@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "table_sql_view.png"
+  ],
+  "attributes": {
+    "width": 24,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-12-28T14:49:34Z"
+    },
+    "size": 934,
+    "lastModificationSignature": "ad9c86678b1e0ef88a925d2edbedf5c4e1d0d0065ea25d470cfaa40852f43198",
+    "height": 24
+  }
+}

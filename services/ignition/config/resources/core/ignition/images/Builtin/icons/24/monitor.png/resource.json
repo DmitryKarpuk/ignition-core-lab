@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "monitor.png"
+  ],
+  "attributes": {
+    "width": 24,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-12-28T14:49:34Z"
+    },
+    "size": 348,
+    "lastModificationSignature": "a968b4318716be399f64f26fe4db3e78f5f15ff548d9335660726c25a4f71f0d",
+    "height": 24
+  }
+}

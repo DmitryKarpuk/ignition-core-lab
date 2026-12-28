@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "arrow_left_green.png"
+  ],
+  "attributes": {
+    "width": 48,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-12-28T14:49:34Z"
+    },
+    "size": 709,
+    "lastModificationSignature": "b0557ad4dcb5736b0ce6a32d33a123451693136e9c6c26e39967f896bd9322ef",
+    "height": 48
+  }
+}

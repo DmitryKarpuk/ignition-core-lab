@@ -1,0 +1,16 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "config.json"
+  ],
+  "attributes": {
+    "lastModification": {
+      "actor": "8.3-migration",
+      "timestamp": "2026-12-28T14:49:21Z"
+    },
+    "lastModificationSignature": "6eb23061a6199b3ab1358f850ef3fafe6d4185a9a38181baf068b53fcbf03b5f"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "monitor_lock.png"
+  ],
+  "attributes": {
+    "width": 24,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-12-28T14:49:34Z"
+    },
+    "size": 670,
+    "lastModificationSignature": "841e9c1062da6552415a1801cdb5b2ea63ec5a31e9816e38209a6c2256e43d25",
+    "height": 24
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "users": [
+    {
+      "uuid": "9409ede0-32d2-4019-8a9c-f72f3ef32506",
+      "username": "opcuauser",
+      "schedule": "Always",
+      "password": "[F9583979]f6e50113588e95ef9d9334b7ba10ed39700e5070c6559a42ea86303b164c197d",
+      "passwordDate": "20261228.154929577+0100",
+      "passwordHistory": [],
+      "createdDate": "20261228.154929576+0100",
+      "lastModifiedDate": "20261228.154929576+0100",
+      "roles": [
+        "90c52cd3-b3fe-4202-9967-0c4bf579b853",
+        "223839d9-7a65-4a41-9861-8d7ba06424bb"
+      ],
+      "extraProps": [],
+      "scheduleAdjustments": [],
+      "contactInfos": []
+    }
+  ],
+  "roles": [
+    {
+      "uuid": "90c52cd3-b3fe-4202-9967-0c4bf579b853",
+      "rolename": "ReadWrite",
+      "description": "ReadWrite role.",
+      "createdDate": "20261228.154929576+0100",
+      "lastModifiedDate": "20261228.154929576+0100"
+    },
+    {
+      "uuid": "223839d9-7a65-4a41-9861-8d7ba06424bb",
+      "rolename": "ConfigureAdmin",
+      "description": "ConfigureAdmin role.",
+      "createdDate": "20261228.154929576+0100",
+      "lastModifiedDate": "20261228.154929576+0100"
+    }
+  ]
+}
